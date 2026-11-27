@@ -1,0 +1,13 @@
+### How to use?
+
+1. Clone this repo to packages/apps/DolbyUI
+
+2. To build add 'device.mk or common.mk' in device tree:
+
+```
+# LunarisDolby
+PRODUCT_PACKAGES += \
+    LunarisDolby
+```
+
+example :- https://github.com/THE-EGO-999-GT/device_xiaomi_sm8350-common/commit/7df9eb31ae2cebe1b1d2513ef5c9cc06f1eac5b5
